@@ -1,0 +1,26 @@
+{
+  "name": "preact-threejs-3d-testing-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Immersive 3D multi-step testing app with scoring, timer and answer review, built with Preact, Three.js, GSAP, anime.js and Tailwind CSS",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "preact": "10.22.1",
+    "three": "0.165.0",
+    "gsap": "3.12.5",
+    "animejs": "3.2.2",
+    "canvas-confetti": "1.9.3"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "2.8.3",
+    "vite": "5.4.21",
+    "tailwindcss": "3.4.6",
+    "postcss": "8.4.39",
+    "autoprefixer": "10.4.19"
+  }
+}
